@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #7c3aed;
+  --accent: #10b981;
+  --background: #faf8ff;
+  --card: #ffffff;
+  --foreground: #1e1233;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: #100a1c;
+  --card: #1b1230;
+  --foreground: #e5e7eb;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-background: var(--background);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+* {
+  border-color: color-mix(in srgb, var(--foreground) 12%, transparent);
+}
